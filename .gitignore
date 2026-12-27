@@ -1,0 +1,23 @@
+# Reports, logs
+*.log
+*.txt
+!README.txt
+reports/
+report-*.txt
+output/
+
+# Secrets
+.env
+*.key
+*.pem
+config.local.*
+
+# System trash
+Thumbs.db
+desktop.ini
+.DS_Store
+*~
+
+# Settings
+.vscode/
+.idea/
